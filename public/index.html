@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f5ed">
+  <meta name="description" content="Shop WearTime's winter edit. Discover outerwear, knits, sneakers, watches and everyday essentials for men and women.">
+  <title>WearTime · Winter Collection</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/media/winter-walk.webp" as="image">
+  <link rel="stylesheet" href="/styles.css?v=7">
+  <script type="module" src="/app.js?v=7"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="announcement">Free delivery in Bangladesh on orders of ৳6,000 or more</div>
+  <header class="site-header">
+    <div class="nav-inner">
+      <button id="mobile-menu" class="icon-button mobile-menu" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      <a class="wordmark" href="/" aria-label="WearTime home">Wear<span>Time</span></a>
+      <nav id="primary-nav" aria-label="Main navigation">
+        <a href="/#shop" data-shop="all">Shop all</a>
+        <a href="/#women" data-shop="Women">Women</a>
+        <a href="/#men" data-shop="Men">Men</a>
+        <a href="/#winter" data-shop="winter" class="nav-winter">Winter</a>
+        <a href="/#sale" data-shop="sale">Sale</a>
+        <button class="mobile-saved" type="button" data-action="wishlist">Saved items</button>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" data-action="search" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg></button>
+        <button class="icon-button account-icon" type="button" data-action="account" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2"/></svg></button>
+        <button class="icon-button wishlist-icon" type="button" data-action="wishlist" aria-label="Saved items"><svg viewBox="0 0 24 24"><path d="M20.8 8.5c0 4.4-8.8 9.5-8.8 9.5S3.2 12.9 3.2 8.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8.8 1.5Z"/></svg></button>
+        <button class="icon-button bag-button" type="button" data-action="bag" aria-label="Shopping bag"><svg viewBox="0 0 24 24"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M9 9V5a3 3 0 0 1 6 0v4"/></svg><span id="bag-counter">0</span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div id="storefront">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-photo" src="/media/winter-walk.webp" alt="A woman and a man in winter clothes walking through snow with pines and mountains behind them" fetchpriority="high" width="1720" height="1146">
+        <div class="hero-inner">
+          <div class="hero-content">
+            <p class="eyebrow hero-kicker"><span></span> The Winter Collection</p>
+            <h1 id="hero-title">Winter<br><em>layers</em></h1>
+            <p class="hero-copy">Coats, knits and everyday essentials for cooler days.</p>
+            <div class="hero-actions">
+              <a href="#winter" class="button button-white" data-shop="winter">Shop the collection</a>
+              <a href="#men" class="button button-outline-light" data-shop="Men">Explore menswear</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="benefits" aria-label="Shopping benefits">
+        <div><svg viewBox="0 0 24 24"><path d="M3 6h12v11H3zM15 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><span>Free delivery over ৳6,000</span></div>
+        <div><svg viewBox="0 0 24 24"><path d="M12 22s7-3 7-10V5l-7-3-7 3v7c0 7 7 10 7 10Z"/><path d="m9 12 2 2 4-4"/></svg><span>Protected customer accounts</span></div>
+        <div><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg><span>Cash on delivery available</span></div>
+      </section>
+      <section class="collection container" aria-labelledby="collection-title">
+        <div class="section-heading">
+          <div><h2 id="collection-title">Shop by category</h2></div>
+          <a href="#shop" data-shop="all" class="text-link">View all products</a>
+        </div>
+        <div class="category-grid" id="category-rail"></div>
+      </section>
+      <section id="shop" class="shop container" aria-labelledby="shop-title">
+        <div class="section-heading">
+          <div><h2 id="shop-title">The winter edit</h2></div>
+          <p id="results-count" class="results-count" aria-live="polite"></p>
+        </div>
+        <div class="shop-toolbar">
+          <div class="tabs" id="shop-tabs" aria-label="Collections">
+            <button type="button" data-shop="all">All products</button><button type="button" data-shop="winter" class="selected">Winter</button><button type="button" data-shop="Men">Men</button><button type="button" data-shop="Women">Women</button><button type="button" data-shop="sale">Sale</button>
+          </div>
+          <form data-form="catalog-search" class="catalog-search">
+            <label class="sr-only" for="catalog-q">Search products</label>
+            <input id="catalog-q" name="q" type="search" maxlength="100" placeholder="Search the collection">
+            <button type="submit" class="button button-plain">Search</button>
+          </form>
+        </div>
+        <div class="refinement-bar">
+          <details id="filter-panel" class="filter-panel">
+            <summary>Filters <span id="filter-count" class="count-pill" hidden></span></summary>
+            <form id="filters-form" data-form="filters" class="filter-fields">
+              <label>Category<select id="category-filter" name="category"></select></label>
+              <label>Color<select id="color-filter" name="color"></select></label>
+              <label>Size<select id="size-filter" name="size"></select></label>
+              <label>Price<select id="price-filter" name="price"></select></label>
+              <label class="filter-check"><input name="buyable" type="checkbox"> Ready to order</label>
+              <div class="filter-actions"><button class="button button-wine" type="submit">Apply filters</button><button class="text-button" type="button" data-action="reset-filters">Clear all</button></div>
+            </form>
+          </details>
+          <label class="sort-field"><span>Sort by</span><select id="sort-filter"><option value="">Featured</option><option value="price-asc">Price low to high</option><option value="price-desc">Price high to low</option><option value="name">Product name</option></select></label>
+        </div>
+        <div id="active-filters" class="active-filters"></div>
+        <div id="product-grid" class="product-grid" aria-live="polite"><p>Loading products…</p></div>
+        <div id="pagination" class="pagination"></div>
+      </section>
+      <section class="edits container" aria-label="Shop departments">
+        <a href="#men" data-shop="Men"><img src="/media/men-editorial.webp" alt="" width="760" height="850" loading="lazy"><span><strong>Menswear</strong><span class="text-link">Shop men</span></span></a>
+        <a href="#women" data-shop="Women"><img src="/media/women-editorial.webp" alt="" width="760" height="850" loading="lazy"><span><strong>Womenswear</strong><span class="text-link">Shop women</span></span></a>
+      </section>
+      <section id="recent-section" class="recent-section container" aria-labelledby="recent-title" hidden>
+        <div class="section-heading"><h2 id="recent-title">Recently viewed</h2><button class="text-button" type="button" data-action="clear-recent">Clear</button></div>
+        <div id="recent-grid" class="product-grid"></div>
+      </section>
+    </div>
+    <section id="admin" class="admin container" hidden></section>
+  </main>
+  <footer id="footer" class="footer">
+    <div class="container footer-inner">
+      <div><a class="wordmark footer-logo" href="/">Wear<span>Time</span></a><p>Winter clothing and everyday essentials.</p></div>
+      <div><h2>Shop</h2><a href="#winter" data-shop="winter">Winter ’26</a><a href="#men" data-shop="Men">Men</a><a href="#women" data-shop="Women">Women</a></div>
+      <div><h2>Account</h2><button type="button" data-action="account">Sign in &amp; orders</button><button type="button" data-action="wishlist">Saved items</button><button type="button" data-action="bag">Shopping bag</button></div>
+      <div><h2>Shopping help</h2><button type="button" data-action="shop-help">Delivery and ordering</button><button type="button" data-action="payment-methods">Payment methods</button></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 WearTime</span><span>Bangladesh · BDT</span></div>
+  </footer>
+  <dialog id="panel" class="panel" aria-labelledby="panel-title">
+    <div class="panel-head"><h2 id="panel-title"></h2><button class="icon-button" type="button" data-action="close" aria-label="Close dialog"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+    <div id="panel-content" class="panel-content"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>

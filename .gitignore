@@ -1,0 +1,6 @@
+dist/
+.data/
+.env
+.sites-runtime/
+node_modules/
+__pycache__/
